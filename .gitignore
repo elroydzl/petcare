@@ -1,0 +1,59 @@
+﻿# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# Android 构建与本机配置
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/key.properties
+android/app/debug/
+android/app/release/
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# APK 与构建产物
+*.apk
+*.aab
+*.ipa
+
+# 敏感配置与密钥
+.env
+.env.*
+*.pem
+*.key
+google-services.json
+GoogleService-Info.plist
+
+# 日志、数据库与临时备份
+*.log
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+_tmp/
+_archive/
+_bench/
+
+# 测试运行产物与开发期内部目录
+qa/
+team/
+tool/
+docs/
+test_driver/
+
+# IDE & 系统
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc

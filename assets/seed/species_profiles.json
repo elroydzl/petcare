@@ -1,0 +1,107 @@
+{
+  "_comment": "物种档案。新增物种只需加一行，不改代码。dailyMetrics 决定首页卡片集；referenceCards 供异宠只读参考；supportsEnergyFormula=false 的物种永不套 RER/DER。",
+  "version": "2026.11",
+  "profiles": [
+    {
+      "code": "cat",
+      "displayName": "猫",
+      "weightUnit": "kg",
+      "weightFreshDays": 14,
+      "weightStaleDays": 45,
+      "supportsEnergyFormula": true,
+      "dailyMetrics": ["medication", "water", "stool", "weight", "food", "companion"],
+      "careTemplates": ["梳毛", "刷牙", "剪指甲", "驱虫"],
+      "referenceCards": []
+    },
+    {
+      "code": "dog",
+      "displayName": "犬",
+      "weightUnit": "kg",
+      "weightFreshDays": 14,
+      "weightStaleDays": 45,
+      "supportsEnergyFormula": true,
+      "dailyMetrics": ["medication", "water", "stool", "weight", "food", "walk"],
+      "careTemplates": ["梳毛", "刷牙", "剪指甲", "洗澡", "驱虫"],
+      "referenceCards": []
+    },
+    {
+      "code": "bird",
+      "displayName": "鸟（鹦鹉等）",
+      "weightUnit": "g",
+      "weightFreshDays": 7,
+      "weightStaleDays": 21,
+      "supportsEnergyFormula": false,
+      "dailyMetrics": ["weight", "stool", "food", "water", "feather", "uvb"],
+      "careTemplates": ["换水", "清理笼底", "晒/照 UVB", "剪羽评估"],
+      "referenceCards": [
+        "晨起空腹称重，日间波动可达 5%",
+        "粪便三部分：成形便 / 尿酸白 / 尿酸盐，任一部分异常需就医",
+        "纯种子饮食易缺钙与维生素 A"
+      ]
+    },
+    {
+      "code": "rabbit",
+      "displayName": "兔",
+      "weightUnit": "g",
+      "weightFreshDays": 7,
+      "weightStaleDays": 21,
+      "supportsEnergyFormula": false,
+      "dailyMetrics": ["weight", "hay", "stool", "water", "food", "teeth"],
+      "careTemplates": ["补干草", "清理厕所", "梳毛（换毛期每日）", "检查门齿"],
+      "referenceCards": [
+        "干草应无限量供应，配合粮约为体重的 4–5%",
+        "12 小时不吃东西即为急症，需立即就医"
+      ]
+    },
+    {
+      "code": "rodent",
+      "displayName": "啮齿（仓鼠/豚鼠/龙猫）",
+      "weightUnit": "g",
+      "weightFreshDays": 7,
+      "weightStaleDays": 21,
+      "supportsEnergyFormula": false,
+      "dailyMetrics": ["weight", "food", "water", "stool", "teeth"],
+      "careTemplates": ["换垫料", "补维生素 C（豚鼠）", "沙浴（龙猫）", "检查颊囊（仓鼠）"],
+      "referenceCards": [
+        "豚鼠无法自行合成维生素 C，需每日补充",
+        "仓鼠颊囊蓄积会导致阻塞，注意观察"
+      ]
+    },
+    {
+      "code": "reptile",
+      "displayName": "爬行（龟/蜥/蛇）",
+      "weightUnit": "g",
+      "weightFreshDays": 7,
+      "weightStaleDays": 21,
+      "supportsEnergyFormula": false,
+      "dailyMetrics": ["weight", "food", "shedding", "stool", "uvb", "humidity"],
+      "careTemplates": ["开/关 UVB", "喷雾控湿", "清理饲养箱", "补钙粉"],
+      "referenceCards": [
+        "喂食频率按物种与年龄，多数成体每周 1–3 次",
+        "蜕皮不畅（残留皮）多与湿度不足有关"
+      ]
+    },
+    {
+      "code": "fish",
+      "displayName": "鱼",
+      "weightUnit": "g",
+      "weightFreshDays": 30,
+      "weightStaleDays": 90,
+      "supportsEnergyFormula": false,
+      "dailyMetrics": ["food", "water"],
+      "careTemplates": ["换水", "检查过滤", "补水/测水温"],
+      "referenceCards": ["只做记录，不做参数分析"]
+    },
+    {
+      "code": "other",
+      "displayName": "其他",
+      "weightUnit": "g",
+      "weightFreshDays": 7,
+      "weightStaleDays": 21,
+      "supportsEnergyFormula": false,
+      "dailyMetrics": ["weight", "food", "water", "stool"],
+      "careTemplates": [],
+      "referenceCards": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# This file configures the analyzer, which statically analyzes Dart code to
+# check for errors, warnings, and lints.
+#
+# The issues identified by the analyzer are surfaced in the UI of Dart-enabled
+# IDEs (https://dart.dev/tools#ides-and-editors). The analyzer can also be
+# invoked from the command line by running `flutter analyze`.
+
+# The following line activates a set of recommended lints for Flutter apps,
+# packages, and plugins designed to encourage good coding practices.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    # 归档区：旧 PetIcons 手绘体系，已停用但保留可回溯，不参与分析
+    - _archive/**
+    # QA 运行产物：qa/runs 下是走查/验收时的临时探针与证据日志，不是产品
+    # 代码。不排除会让全仓 analyze 被这些一次性探针的报错污染（QA 每轮都会
+    # 新建目录），排除后仍可用 `flutter analyze qa/runs/...` 单独检查。
+    - qa/runs/**
+    # 草稿区：_tmp/ 是改前备份与临时解包 dump 的落脚点，QA 每轮重建一次，
+    # 平时不存在。不排除的话，只要它在，全仓 analyze 就会被上百条不属于
+    # 产品代码的报错淹掉（2026-11-22 收口时 1060 个文件 / 1.55 GB）。
+    - _tmp/**
+
+linter:
+  # The lint rules applied to this project can be customized in the
+  # section below to disable rules from the `package:flutter_lints/flutter.yaml`
+  # included above or to enable additional rules. A list of all available lints
+  # and their documentation is published at https://dart.dev/lints.
+  #
+  # Instead of disabling a lint rule for the entire project in the
+  # section below, it can also be suppressed for a single line of code
+  # or a specific dart file by using the `// ignore: name_of_lint` and
+  # `// ignore_for_file: name_of_lint` syntax on the line or in the file
+  # producing the lint.
+  rules:
+    # avoid_print: false  # Uncomment to disable the `avoid_print` rule
+    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
+
+# Additional information about this file can be found at
+# https://dart.dev/guides/language/analysis-options

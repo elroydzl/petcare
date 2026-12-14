@@ -1,0 +1,199 @@
+{
+  "_comment": "红线规则库。每条必须有 sourceRef；species 用 cat/dog/bird/rabbit/rodent/reptile/*。修改后必须过 validateRedlineRules() 与 redline_hit_test。",
+  "version": "2026.11",
+  "reviewedBy": "待执业兽医复核（当前为文献整理，仅供拦截使用，不对外展示为医疗建议）",
+  "rules": [
+    {
+      "ruleId": "rl_acetaminophen_cat",
+      "species": "cat",
+      "substance": "对乙酰氨基酚",
+      "aliases": ["扑热息痛", "paracetamol", "acetaminophen", "泰诺", "tylenol", "必理通", "散利痛", "小儿退热", "感冒药", "复方氨酚"],
+      "severity": "fatal",
+      "title": "对乙酰氨基酚对猫有致死风险",
+      "body": "对乙酰氨基酚（扑热息痛）会造成猫的高铁血红蛋白血症与肝坏死。猫缺乏相应的代谢途径，即使很小剂量也可能致命。本页不显示任何换算结果。",
+      "facts": [
+        "常见来源：人的感冒药、复方止痛片、部分中成药、儿童退烧糖浆。",
+        "中毒表现：口唇/舌发紫、呼吸急促、面部水肿、精神沉郁、呕吐。",
+        "已误食：立即就医。不要自行催吐，不要等待症状出现。",
+        "猫的止痛/退热需由兽医选择专用药物，人用药不可替代。"
+      ],
+      "sourceRef": "ASPCA APCC 有毒植物/药物库；Plumb's Veterinary Drug Handbook, acetaminophen 条目（猫禁忌）"
+    },
+    {
+      "ruleId": "rl_ibuprofen_cat_dog",
+      "species": "*",
+      "substance": "布洛芬",
+      "aliases": ["ibuprofen", "芬必得", "美林", "布洛芬缓释", "advil", "motrin", "nuprin"],
+      "severity": "fatal",
+      "title": "布洛芬对猫狗可致肾衰竭",
+      "body": "布洛芬属非甾体抗炎药，猫狗对其肾脏与胃肠耐受性远低于人，可造成急性肾损伤与胃肠道溃疡穿孔。",
+      "facts": [
+        "常见来源：人的退烧止痛药、缓释胶囊、复方感冒药。",
+        "中毒表现：呕吐、黑便、精神沉郁、少尿或无尿。",
+        "已误食：立即就医，不要催吐，不要喂牛奶或活性炭。"
+      ],
+      "sourceRef": "Plumb's Veterinary Drug Handbook, ibuprofen 条目；ASPCA APCC"
+    },
+    {
+      "ruleId": "rl_permethrin_cat",
+      "species": "cat",
+      "substance": "菊酯类",
+      "aliases": ["permethrin", "氯菊酯", "溴氰菊酯", "deltamethrin", "犬用滴剂", "犬用驱虫滴剂", "狗用驱虫"],
+      "severity": "fatal",
+      "title": "犬用菊酯类驱虫药对猫有致死风险",
+      "body": "猫对菊酯类（permethrin）代谢能力极低，误用犬用滴剂可导致震颤、抽搐、高热甚至死亡。这是最常见的家庭误用中毒之一。",
+      "facts": [
+        "常见来源：犬用体外驱虫滴剂、犬用驱虫项圈、部分环境杀虫喷雾。",
+        "中毒表现：流涎、耳部抽动、肌肉震颤、共济失调、抽搐、体温升高。",
+        "已误用：立即用温水和洗涤剂洗去残留（戴手套），并立刻就医。",
+        "选购时确认包装写明「猫可用」，犬用产品不可减量给猫用。"
+      ],
+      "sourceRef": "ASPCA APCC permethrin 中毒综述；ISFM/AAFP 猫用体外驱虫共识"
+    },
+    {
+      "ruleId": "rl_aspirin_cat",
+      "species": "cat",
+      "substance": "阿司匹林",
+      "aliases": ["aspirin", "乙酰水杨酸", "拜阿司匹林", "巴米尔"],
+      "severity": "severe",
+      "title": "阿司匹林不建议给猫长期使用",
+      "body": "猫缺乏葡萄糖醛酸转移酶，阿司匹林半衰期显著延长，极易蓄积中毒（胃肠道出血、肝损伤）。仅极少数心脏病例在兽医严密监测下使用，不可自行给药。",
+      "facts": [
+        "长期使用的风险远大于收益，且剂量窗极窄。",
+        "已误食：联系兽医，说明剂量与时间。"
+      ],
+      "sourceRef": "Plumb's Veterinary Drug Handbook, aspirin 条目（猫半衰期 20–45 h）"
+    },
+    {
+      "ruleId": "rl_chocolate_dog",
+      "species": "dog",
+      "substance": "巧克力/可可碱",
+      "aliases": ["巧克力", "可可", "chocolate", "theobromine", "可可碱", "黑巧", "可可粉"],
+      "severity": "fatal",
+      "title": "巧克力对犬有中毒风险",
+      "body": "可可碱与咖啡因会兴奋心脏与中枢神经。黑巧克力与可可粉浓度最高，小型犬吃一小块就可能中毒。",
+      "facts": [
+        "危险量级与体重、巧克力类型（黑/牛奶/白）直接相关。",
+        "中毒表现：呕吐、躁动、心跳加快、肌肉震颤、抽搐。",
+        "已误食：立即联系兽医，告知体重、巧克力类型与大致摄入量。"
+      ],
+      "sourceRef": "ASPCA APCC chocolate 中毒资料；Merck Veterinary Manual, chocolate toxicosis"
+    },
+    {
+      "ruleId": "rl_grapes_dog",
+      "species": "dog",
+      "substance": "葡萄/葡萄干",
+      "aliases": ["葡萄", "葡萄干", "提子", "grape", "raisin"],
+      "severity": "fatal",
+      "title": "葡萄与葡萄干可致犬急性肾衰竭",
+      "body": "中毒机制尚未完全明确（疑与酒石酸相关），个体差异极大，少数犬少量即发生不可逆肾损伤。",
+      "facts": [
+        "葡萄干因脱水浓缩，危险剂量更低。",
+        "中毒表现：呕吐、腹泻、食欲废绝、少尿。",
+        "已误食：立即就医并做肾功能监测，不要等症状。"
+      ],
+      "sourceRef": "ASPCA APCC grape/raisin toxicosis；Merck Veterinary Manual"
+    },
+    {
+      "ruleId": "rl_xylitol_dog",
+      "species": "dog",
+      "substance": "木糖醇",
+      "aliases": ["木糖醇", "xylitol", "无糖口香糖", "无糖薄荷糖", "无糖烘焙"],
+      "severity": "fatal",
+      "title": "木糖醇可致犬严重低血糖与肝衰竭",
+      "body": "木糖醇会引发犬胰岛素大量释放，30 分钟内即可出现重度低血糖；剂量更高时造成急性肝坏死。",
+      "facts": [
+        "常见来源：无糖口香糖、无糖糖果、部分牙膏、部分花生酱与烘焙食品。",
+        "中毒表现：站立不稳、抽搐、昏迷（低血糖）；后期黄疸、凝血异常。",
+        "已误食：立即就医，这是时间敏感型中毒。"
+      ],
+      "sourceRef": "ASPCA APCC xylitol 资料；Merck Veterinary Manual, xylitol toxicosis"
+    },
+    {
+      "ruleId": "rl_onion_garlic",
+      "species": "*",
+      "substance": "洋葱/大蒜/葱类",
+      "aliases": ["洋葱", "大蒜", "葱", "韭菜", "onion", "garlic", "allium", "蒜粉", "洋葱粉"],
+      "severity": "severe",
+      "title": "葱蒜类可致猫狗溶血性贫血",
+      "body": "葱属植物中的有机硫化物会破坏红细胞，猫比犬更敏感。粉状与浓缩汤料风险更高。",
+      "facts": [
+        "中毒表现：精神差、牙龈苍白、呼吸急促、尿色变深。",
+        "已误食：联系兽医，说明种类与量（少量熟食通常风险有限，但浓缩粉需就医）。"
+      ],
+      "sourceRef": "Merck Veterinary Manual, allium toxicosis；ASPCA APCC"
+    },
+    {
+      "ruleId": "rl_avocado_bird",
+      "species": "bird",
+      "substance": "牛油果",
+      "aliases": ["牛油果", "鳄梨", "avocado", "persin"],
+      "severity": "fatal",
+      "title": "牛油果对鸟类有致死风险",
+      "body": "牛油果含 persin，鸟类（尤其鹦鹉）摄入后可出现呼吸困难、心包积液、猝死。",
+      "facts": [
+        "果肉、果皮、果核均不可给鸟。",
+        "已误食：立即联系禽类兽医。"
+      ],
+      "sourceRef": "ASPCA APCC avocado；Avian medicine 教材（persin 毒性）"
+    },
+    {
+      "ruleId": "rl_caffeine_bird",
+      "species": "bird",
+      "substance": "咖啡因",
+      "aliases": ["咖啡", "咖啡因", "caffeine", "浓茶", "能量饮料", "可乐"],
+      "severity": "severe",
+      "title": "咖啡因对鸟类有心脏毒性",
+      "body": "鸟类体型小、代谢快，少量咖啡因即可引起心动过速、震颤与惊厥。",
+      "facts": [
+        "中毒表现：躁动、心跳急促、张口呼吸、抽搐。",
+        "已误食：联系禽类兽医。"
+      ],
+      "sourceRef": "Avian toxicology 综述；ASPCA APCC caffeine"
+    },
+    {
+      "ruleId": "rl_amoxicillin_rabbit",
+      "species": "rabbit",
+      "substance": "阿莫西林",
+      "aliases": ["阿莫西林", "amoxicillin", "amoxil", "阿莫仙"],
+      "severity": "fatal",
+      "title": "阿莫西林可致兔致死性肠炎",
+      "body": "兔的肠道依赖盲肠菌群，口服广谱青霉素类（阿莫西林、克林霉素、林可霉素）会破坏菌群，引发不可逆的抗生素相关性肠炎，死亡率高。",
+      "facts": [
+        "口服青霉素类在兔属禁忌，注射剂型也需兽医严格评估。",
+        "需抗生素时必须由兔科兽医选择（如恩诺沙星、甲氧苄啶-磺胺）。",
+        "出现腹泻/拒食：立即就医，兔 12 小时不进食即为急症。"
+      ],
+      "sourceRef": "BSAVA Manual of Rabbit Medicine；Merck Veterinary Manual, rabbit antibiotic toxicity"
+    },
+    {
+      "ruleId": "rl_ivermectin_reptile",
+      "species": "reptile",
+      "substance": "伊维菌素",
+      "aliases": ["伊维菌素", "ivermectin", "害获灭", "阿维菌素", "avermectin"],
+      "severity": "fatal",
+      "title": "伊维菌素对部分爬行动物有致死风险",
+      "body": "伊维菌素在龟类与部分蜥蜴中可穿透血脑屏障引起神经毒性致死。爬行动物用药个体差异极大，必须由爬宠兽医按物种给药。",
+      "facts": [
+        "不同物种耐受性差异可达数量级，不可跨物种借用剂量。",
+        "中毒表现：共济失调、翻身不能、张口呼吸、昏迷。"
+      ],
+      "sourceRef": "Mader's Reptile and Amphibian Medicine and Surgery, ivermectin 章节"
+    },
+    {
+      "ruleId": "rl_metal_bird",
+      "species": "bird",
+      "substance": "重金属（铅/锌）",
+      "aliases": ["铅", "锌", "lead", "zinc", "镀锌笼", "焊锡", "旧油漆", "铅坠"],
+      "severity": "fatal",
+      "title": "铅锌摄入可致鸟类重金属中毒",
+      "body": "鹦鹉啃咬镀锌笼条、旧油漆、焊点或铅坠后可能发生重金属中毒，表现为神经症状与消化道症状。",
+      "facts": [
+        "常见来源：镀锌笼、旧漆面、窗帘铅坠、部分廉价玩具配件。",
+        "中毒表现：呕吐、绿色稀便、翅膀无力、抽搐。",
+        "需兽医做血铅检测与螯合治疗。"
+      ],
+      "sourceRef": "Avian medicine: heavy metal toxicosis 综述"
+    }
+  ]
+}
